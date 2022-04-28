@@ -4,4 +4,4 @@ Maybe also interesting: https://github.com/slsdo/volumetric-cloud/blob/master/Vo
 
 https://www.chemie.de/lexikon/Lambert-Beersches_Gesetz.html
 
-[#22](/FireDynamics/VRSmokeVis/issues/22)
+[#22](../issues/22)
