@@ -4,16 +4,22 @@
 
 ### Next steps
 #### 1. VR-support
-theoretisch schon implementiert, aber noch nicht getestet, daher vermutlich noch mit Bugs/Problemen verbunden
-#### 2. Optimierung
-wie weit tatsächlich optimiert werden muss, hängt von der Performance auf einem vernünftigen System mit ordentlicher Grafikkarte ab
-#### 3. Validierung
+The engine offers built-in VR support that we utilize in the project. It is based on the OpenXR standard, which allows writing generalized code for all head mounted displays (HMDs).
+
+#### 2. Optimization
+The code still has to be benchmarked and profiled. Measuring the performance will show whether the code still needs to be optimized further (e.g. [the raymarching](smoke-rendering)) or not.
+
+#### 3. Validation
 besonders des Rauches
-#### 4. Dynamische Belichtung
+
+#### 4. Dynamic Lighting
 also das automatische proben der Volumes, um das Licht im Verlauf der Zeit entsprechend zu dimmen
-#### 5. Flamme visualisieren
-ist built-in, sollte also nicht lange dauern es einzubauen. Das größte Problem ist dem SmokeView-File zu entnehmen, wie die Flamme aussehen soll
+
+#### 5. Visualize flame
+There are [built-in ways](../issues/19) to visualize fire/flames in the engine, so we just have to extract information about the heat source by cutting off the heat-release-rate at a specific threshold and use the remaining cells as indication of flames.
+
 #### 6. VR-UI
-in der VR muss das UI sicherlich anders gestaltet sein als auf einem normalen Bildschirm
+The UI in the VR has to be accessible with VR controllers and should not be a simple HUD. Instead, there have to be other options to control the simulation.
+
 #### 7. Deployment
-also CI/CD, aber auch Support von verschiedenen Platformen, VR Headsets, etc.
+This includes CI/CD pipelines to run automated tests as well as static code analysis. We will also have to check for compatibility with different systems (Windows, Unix, Mac, etc.), GPUs (Amd, Nvidia, etc.) and HMDs (Oculus, Vive, etc.).
