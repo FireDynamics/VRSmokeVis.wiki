@@ -1,8 +1,8 @@
-Current implementation:  
+### Current implementation
 
 
 
-Next steps:  
+### Next steps
 #### 1. VR-support
 theoretisch schon implementiert, aber noch nicht getestet, daher vermutlich noch mit Bugs/Problemen verbunden
 #### 2. Optimierung
