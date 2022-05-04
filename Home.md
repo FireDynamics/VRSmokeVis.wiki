@@ -1,10 +1,7 @@
 ## Current implementation
 
-### Preprocessing
+### [Preprocessing](preprocessing)
 
-#### Automatic (at runtime)
-
-#### Manually (before runtime)
 
 
 ### Loading data
