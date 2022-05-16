@@ -2,10 +2,9 @@
 
 ### [Preprocessing](preprocessing)
 
-
-
 ### Loading data
 
+### [Config](config)
 
 ## Next steps
 ### 1. VR-support
