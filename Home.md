@@ -6,6 +6,8 @@
 
 ### [Config](config)
 
+### [Removing a simulation in the editor](Removing-a-simulation-in-the-editor)
+
 ## Next steps
 ### 1. VR-support
 The engine offers built-in VR support that we utilize in the project. It is based on the OpenXR standard, which allows writing generalized code for all head mounted displays (HMDs).
