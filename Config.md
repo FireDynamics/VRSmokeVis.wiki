@@ -1,3 +1,5 @@
+The Engine has built-in support for configuration, which makes it possible to define a class with attributes that are supposed to be configurable by the user in a file that gets created automatically. That file can be modified by the user and will be read in each time at the start of the game and automatically populates the class's values with the ones read in from the file.  
+
 Example config: _VRSmokeVis/Saved/Config/WindowsEditor/SimulationProperties.ini_
 ```
 [/Script/VRSmokeVis.VRSSConfig]
