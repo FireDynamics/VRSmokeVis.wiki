@@ -1,0 +1,1 @@
+Loading data can be done in two ways
