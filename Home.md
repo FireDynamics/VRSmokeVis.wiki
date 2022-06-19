@@ -2,11 +2,13 @@
 
 ### [Preprocessing](preprocessing)
 
-### Loading data
+### [Loading data](Loading-data)
 
 ### [Config](config)
 
 ### [Removing a simulation in the editor](Removing-a-simulation-in-the-editor)
+
+### [Smoke visualization](Smoke-Visualization)
 
 ## Next steps
 ### 1. VR-support
