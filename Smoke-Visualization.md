@@ -1,2 +1,0 @@
-Smoke is visualized in the engine using a custom raymarching approach implemented using hlsl shaders.  
-As the data is available as volumentric data (a three-dimensional array), querying the data using raymarching makes sense.
