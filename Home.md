@@ -8,14 +8,14 @@
 
 ### [Removing a simulation in the editor](Removing-a-simulation-in-the-editor)
 
-### [Smoke visualization](Smoke-Visualization)
+### [Smoke visualization](Smoke-Rendering)
 
 ## Next steps
 ### 1. VR-support
 The engine offers built-in VR support that we utilize in the project. It is based on the OpenXR standard, which allows writing generalized code for all head mounted displays (HMDs).
 
 ### 2. Optimization
-The code still has to be benchmarked and profiled. [Measuring the performance](../issues/27) will show whether the code still needs to be optimized further (e.g. [the raymarching](smoke-rendering)) or not.
+The code still has to be benchmarked and profiled. [Measuring the performance](../issues/27) will show whether the code still needs to be optimized further (e.g. [the raymarching](Smoke-Rendering)) or not.
 
 ### 3. Validation
 [Especially of the smoke](../issues/9), as we try to emulate realistic situations where visibility (and therefore also darkness) play a major role.
