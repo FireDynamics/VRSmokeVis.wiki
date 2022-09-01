@@ -10,6 +10,8 @@
 
 ### [Smoke visualization](Smoke-Rendering)
 
+### [Obstruction visualization](Obstruction-Visualization)
+
 ## Next steps
 ### 1. VR-support
 The engine offers built-in VR support that we utilize in the project. It is based on the OpenXR standard, which allows writing generalized code for all head mounted displays (HMDs).
