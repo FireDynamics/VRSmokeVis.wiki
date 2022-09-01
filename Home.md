@@ -27,7 +27,7 @@ Due to the nature of the implementation, the engine's lighting is completely sep
 There are [built-in ways](../issues/19) to visualize fire/flames in the engine, so we just have to extract information about the heat source by cutting off the heat-release-rate at a specific threshold and use the remaining cells as indication of flames.
 
 ### 6. VR-UI
-The UI in the VR has to be accessible with VR controllers and should not be a simple HUD. Instead, there have to be other options to control the simulation.
+The [UI in the VR](../issues/34) has to be fully accessible with VR controllers and should not be a simple HUD. Instead, there have to be other options to control the simulation. There is a basic VR UI implemented already, but the functionality does not yet cover everything of the regular UI.
 
 ### 7. Deployment
 This includes [CI/CD pipelines](../issues/26) to run automated tests as well as static code analysis. We will also have to check for compatibility with different systems (Windows, Unix, Mac, etc.), GPUs (Amd, Nvidia, etc.) and HMDs (Oculus, Vive, etc.).
